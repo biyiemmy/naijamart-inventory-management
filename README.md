@@ -102,6 +102,39 @@ cd naijamart-inventory-management
 
 The `screenshots/` directory contains evidence of the SQL queries and their corresponding results in MySQL Workbench.
 
+### 1. All Products
+![All Products](screenshots/01-all-products.png)
+
+### 2. Selected Columns and Category
+![Selected Columns and Category](screenshots/02-selected-columns-and-category.png)
+
+### 3. Inserted Products
+![Inserted Products](screenshots/03_inserted_products.png)
+
+### 4. Price and Low-Stock Filters
+![Price and Low-Stock Filters](screenshots/04-price-and-low-stock-filters.png)
+
+### 5. Price Sorting
+![Price Sorting](screenshots/05-price-sorting.png)
+
+### 6. Alphabetical Sorting
+![Alphabetical Sorting](screenshots/06-alphabetical-sorting.png)
+
+### 7. Limiting Query Results
+![Limiting Query Results](screenshots/07-limiting-query-results.png)
+
+### 8. Updating Product Price
+![Updating Product Price](screenshots/08-update-product-price.png)
+
+### 9. Updating Product Price and Quantity
+![Updating Product Price and Quantity](screenshots/09-update-product-price-and-quantity.png)
+
+### 10. Deleting a Product
+![Deleting a Product](screenshots/10-delete-product.png)
+
+### 11. Verifying Product Deletion
+![Verifying Product Deletion](screenshots/11-verify-product-deletion.png)
+
 ## Learning Outcomes
 
 Through this project, I gained practical experience with:
