@@ -70,3 +70,34 @@ WHERE price > 5.00;
 SELECT *
 FROM products
 WHERE quantity < 10;
+
+-- STEP 6: SORTING AND LIMITING RESULTS
+
+USE naijamart_db;
+
+-- 6.1 Sort products by price (ascending)
+SELECT *
+FROM products
+ORDER BY price ASC;
+
+-- 6.2 Sort products by price (descending)
+SELECT *
+FROM products
+ORDER BY price DESC;
+
+-- 6.3 Sort products alphabetically
+SELECT *
+FROM products
+ORDER BY name ASC;
+
+-- 6.4 Display the five most expensive products
+SELECT *
+FROM products
+ORDER BY price DESC
+LIMIT 5;
+
+-- 6.5 Display the five products with the lowest stock
+SELECT *
+FROM products
+ORDER BY quantity ASC
+LIMIT 5;
