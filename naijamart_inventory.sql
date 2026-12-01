@@ -47,3 +47,26 @@ SELECT * FROM products;
 -- Count inventory records
 SELECT COUNT(*) AS total_products
 FROM products;
+
+-- 5. RETRIEVING PRODUCTS WITH SELECT
+-- 5.1 Retrieve all products
+SELECT * FROM products;
+
+-- 5.2 Retrieve selected columns
+SELECT name, price, quantity
+FROM products;
+
+-- 5.3 Retrieve products by category
+SELECT *
+FROM products
+WHERE category = 'Beverages';
+
+-- 5.4 Retrieve products priced above $5
+SELECT *
+FROM products
+WHERE price > 5.00;
+
+-- 5.5 Retrieve products with low stock
+SELECT *
+FROM products
+WHERE quantity < 10;
