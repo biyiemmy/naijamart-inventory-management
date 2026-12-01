@@ -101,3 +101,37 @@ SELECT *
 FROM products
 ORDER BY quantity ASC
 LIMIT 5;
+
+-- STEP 7: UPDATING PRODUCT INFORMATION
+
+USE naijamart_db;
+
+-- 7.1 Update a product's price
+UPDATE products
+SET price = 5.99
+WHERE name = 'Cheerios Cereal 18oz';
+
+-- 7.2 Verify the price update
+SELECT name, price, quantity
+FROM products
+WHERE name = 'Cheerios Cereal 18oz';
+
+-- 7.3 Update a product's stock quantity
+UPDATE products
+SET quantity = 40
+WHERE name = 'Cheerios Cereal 18oz';
+
+-- 7.4 Update multiple fields
+UPDATE products
+SET
+    price = 5.29,
+    quantity = 25
+WHERE name = 'Skippy Peanut Butter 16oz';
+
+-- 7.5 Verify both product updates
+SELECT name, price, quantity
+FROM products
+WHERE name IN (
+    'Cheerios Cereal 18oz',
+    'Skippy Peanut Butter 16oz'
+);
