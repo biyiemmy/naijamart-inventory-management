@@ -135,3 +135,25 @@ WHERE name IN (
     'Cheerios Cereal 18oz',
     'Skippy Peanut Butter 16oz'
 );
+
+-- STEP 8: DELETING PRODUCTS
+
+USE naijamart_db;
+
+-- 8.1 Identify the product before deletion
+SELECT *
+FROM products
+WHERE name = 'Oreo Cookies Family Pack';
+
+-- 8.2 Delete the selected product
+DELETE FROM products
+WHERE name = 'Oreo Cookies Family Pack';
+
+-- 8.3 Verify the deletion
+SELECT *
+FROM products
+WHERE name = 'Oreo Cookies Family Pack';
+
+-- 8.4 Count remaining products
+SELECT COUNT(*) AS total_products
+FROM products;
