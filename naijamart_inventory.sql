@@ -20,3 +20,30 @@ CREATE TABLE products (
     quantity INT NOT NULL DEFAULT 0,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+
+-- Step 5: Insert Products into the Inventory
+
+INSERT INTO products (name, description, category, price, quantity)
+VALUES
+('Cheerios Cereal 18oz', 'Original toasted oat cereal, 18 oz box', 'Grocery', 5.49, 24),
+('Skippy Peanut Butter 16oz', 'Creamy peanut butter, 16 oz jar', 'Grocery', 4.79, 18),
+('Heinz Tomato Ketchup 20oz', 'Tomato ketchup, 20 oz bottle', 'Grocery', 3.99, 30),
+('Kraft Mac and Cheese 7.25oz', 'Original macaroni and cheese dinner, 7.25 oz box', 'Grocery', 1.29, 65),
+('Lays Classic Potato Chips 8oz', 'Classic salted potato chips, 8 oz bag', 'Snacks', 4.99, 12),
+('Oreo Cookies Family Pack', 'Chocolate sandwich cookies family size pack', 'Snacks', 5.99, 8),
+('Coca-Cola 12-Pack', 'Classic Coca-Cola soft drinks, 12 cans', 'Beverages', 7.49, 40),
+('Tropicana Orange Juice 52oz', 'Pure orange juice, 52 oz bottle', 'Beverages', 5.79, 15),
+('Great Value Whole Milk 1 Gallon', 'Whole milk, 1 gallon container', 'Dairy', 4.29, 22),
+('Philadelphia Cream Cheese 8oz', 'Original cream cheese, 8 oz package', 'Dairy', 4.49, 11),
+('DiGiorno Pepperoni Pizza', 'Frozen pepperoni rising crust pizza', 'Frozen Foods', 8.99, 7),
+('Tyson Chicken Nuggets 32oz', 'Frozen chicken nuggets, 32 oz bag', 'Frozen Foods', 12.99, 9),
+('Tide Laundry Detergent 92oz', 'Liquid laundry detergent, 92 oz bottle', 'Household', 16.99, 5),
+('Dawn Dish Soap 18oz', 'Dishwashing liquid, 18 oz bottle', 'Household', 4.99, 35),
+('Colgate Total Toothpaste 4.8oz', 'Fluoride toothpaste, 4.8 oz tube', 'Personal Care', 3.99, 28);
+
+-- Verify inserted products
+SELECT * FROM products;
+
+-- Count inventory records
+SELECT COUNT(*) AS total_products
+FROM products;
